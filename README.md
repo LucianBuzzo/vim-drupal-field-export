@@ -1,5 +1,5 @@
 # README #
-This plugin pretty prints php code for programatically creating fields and fields instances,  for use with a site deployment module in function implementing hook_update_N.
+This plugin pretty-prints PHP code for programmatically creating fields and field instances, for use with a site deployment module in a function implementing hook_update_N.
 
 ## Requirements ##
 The module requires that you have drush installed and are executing the function within a drupal installation directory.
@@ -13,7 +13,7 @@ To install this plugin with pathogen, run the following in a terminal:
 #!shell
 
 cd ~/.vim/bundle
-git clone https://bitbucket.org/lbuzzo/vim-drupal-field-export.git
+git clone https://github.com/LucianBuzzo/vim-drupal-field-export.git
 ```
 
 ## Usage ##
